@@ -1,0 +1,11 @@
+<section class="home-page">
+  <div class="home-banner">
+    <img src="{{ theme.asset_url }}/banner.jpg" alt="静かな海の風景" loading="eager">
+  </div>
+  <div class="home-intro page-content">{{{ page.content }}}</div>
+  <section class="home-latest" aria-label="最新の記事">
+    <h2 class="section-title">Recent posts</h2>
+    {{{ list.latest_pages }}}
+    <p class="home-more"><a href="{{ nav.all_url }}">すべての記事を見る →</a></p>
+  </section>
+</section>

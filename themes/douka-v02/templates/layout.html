@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="{{ site.language }}">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  {{{ page.seo_head_html }}}
+  <link rel="icon" href="{{ theme.asset_url }}/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="{{ theme.asset_url }}/style.css">
+</head>
+<body>
+  <div class="site-shell">
+    <header class="site-header">
+      <a class="site-title" href="{{ nav.home_url }}">{{ site.name }}</a>
+      <nav class="site-nav" aria-label="メインナビゲーション">
+        <a href="{{ nav.all_url }}">Archive</a>
+        <a href="{{ nav.about_url }}">About</a>
+      </nav>
+    </header>
+    <main id="main-content" class="site-main">{{{ page.body }}}</main>
+    <footer class="site-footer"><small>© {{ site.name }}</small></footer>
+  </div>
+</body>
+</html>

@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="{{ page.language }}">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  {{{ page.seo_head_html }}}
+  {{{ site.analytics_html }}}
+  <link rel="icon" href="{{ theme.favicon_url }}" type="{{ theme.favicon_type }}">
+  <link rel="apple-touch-icon" href="{{ theme.apple_touch_icon_url }}">
+  <link rel="stylesheet" href="{{ theme.asset_url }}/style.css">
+</head>
+<body>
+  <div class="site-shell">
+    <header class="site-header">
+      <a class="site-title" href="{{ site.home_url }}">douka</a>
+      <nav class="site-nav" aria-label="メインナビゲーション">
+        <a href="{{ nav.all_url }}">Archive</a>
+        <a href="{{ site.about_url }}">About</a>
+      </nav>
+    </header>
+    <main id="main-content" class="site-main">
+      {{{ page.body }}}
+    </main>
+    <footer class="site-footer"><small>© douka</small></footer>
+  </div>
+</body>
+</html>

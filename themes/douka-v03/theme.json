@@ -1,0 +1,8 @@
+{
+  "name": "douka-v03",
+  "display_name": "douka v0.3",
+  "version": "0.3.0",
+  "requires_tomos": "0.6.2",
+  "description": "Quiet journal theme for Tomos GitHub with reading progress and theme switch.",
+  "author": "douka"
+}

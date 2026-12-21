@@ -37,7 +37,7 @@ return [
         'language' => 'ja',
     ],
     'theme' => [
-        'name' => 'douka-v03',
+        'name' => 'douka-v031',
     ],
     'paths' => [
         'content_dir' => __DIR__ . '/content',

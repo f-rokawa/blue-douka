@@ -1,8 +1,0 @@
-{
-  "name": "douka-v02",
-  "display_name": "douka v0.2",
-  "version": "0.2.0",
-  "description": "静かな日記のためのミニマルなTomos GitHubテーマ。Home限定バナーと日付付き記事一覧。",
-  "author": "douka",
-  "requires_tomos": "0.6.2"
-}

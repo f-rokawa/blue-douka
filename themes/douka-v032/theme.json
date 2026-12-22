@@ -1,0 +1,8 @@
+{
+  "name": "douka-v032",
+  "display_name": "douka v0.3.2",
+  "version": "0.3.2",
+  "requires_tomos": "0.6.2",
+  "description": "CSS-only journal theme with archive and tag list styling",
+  "author": "douka"
+}

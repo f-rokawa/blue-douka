@@ -193,7 +193,7 @@ input:focus-visible+label {
 
 .home-banner img {
     width: 100%;
-    height: clamp(190px, 33vw, 340px);
+    height: clamp(160px, 25vw, 280px);
     display: block;
     object-fit: cover;
     border-radius: 0
@@ -677,7 +677,7 @@ html:has(head link[rel="canonical"][href*="/tags/"]) .page-article .page-content
     justify-content: center;
     color: var(--link);
     text-decoration: none;
-    font-size: 12px;
+    font-size: 14px;
     z-index: 11
 }
 

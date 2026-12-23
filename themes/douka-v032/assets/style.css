@@ -785,3 +785,48 @@ html:has(head link[rel="canonical"][href*="/tags/"]) .page-article .page-content
         margin-left: 0
     }
 }
+/* ========================================
+   タグ別記事一覧
+   ======================================== */
+
+/* 一覧全体 */
+.page-content .tag-page .tag-page-list {
+  list-style: none;
+  max-width: 560px;
+  margin: 0;
+  padding: 0;
+}
+
+/* 各記事 */
+.page-content .tag-page .tag-page-list > li {
+  display: block;
+  list-style: none;
+  margin: 0;
+  padding: 11px 0;
+  line-height: 1.7;
+}
+
+/* リストマーカーを削除 */
+.page-content .tag-page .tag-page-list > li::marker {
+  content: "";
+}
+
+/* 記事タイトル */
+.page-content .tag-page .tag-page-list > li > a {
+  color: var(--text);
+  font-size: 15px;
+  font-weight: 400;
+  text-decoration: none;
+}
+
+/* ホバー時 */
+.page-content .tag-page .tag-page-list > li > a:hover {
+  color: var(--link-hover);
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+
+/* 記事の抜粋を非表示 */
+.page-content .tag-page .tag-page-list > li > p {
+  display: none;
+}

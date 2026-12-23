@@ -428,8 +428,13 @@ input:focus-visible+label {
 
 /* ArchiveからAboutページを除外 */
 
+/* Archiveから固定ページを除外 */
+
 html:has(link[rel="canonical"][href$="/all/"])
-.page-list-items > li:has(a[href$="/blue-douka/about/"]) {
+.page-list-items > li:has(
+  a[href="/blue-douka/"],
+  a[href^="/blue-douka/about"]
+) {
   display: none;
 }
 

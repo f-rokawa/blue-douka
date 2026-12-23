@@ -426,6 +426,13 @@ input:focus-visible+label {
     font: 400 12px/1.6 'Comfortaa', sans-serif
 }
 
+/* ArchiveからAboutページを除外 */
+
+html:has(link[rel="canonical"][href$="/all/"])
+.page-list-items > li:has(a[href$="/blue-douka/about/"]) {
+  display: none;
+}
+
 .page-list-items a,
 .page-content .page-list-items a {
     color: var(--text);
